@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/umeriplex/ui-future-systems/static/css/main.3b480af1.css",
+    "main.js": "/umeriplex/ui-future-systems/static/js/main.221d7314.js",
+    "static/js/453.f69d6b4e.chunk.js": "/umeriplex/ui-future-systems/static/js/453.f69d6b4e.chunk.js",
+    "index.html": "/umeriplex/ui-future-systems/index.html",
+    "main.3b480af1.css.map": "/umeriplex/ui-future-systems/static/css/main.3b480af1.css.map",
+    "main.221d7314.js.map": "/umeriplex/ui-future-systems/static/js/main.221d7314.js.map",
+    "453.f69d6b4e.chunk.js.map": "/umeriplex/ui-future-systems/static/js/453.f69d6b4e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b480af1.css",
+    "static/js/main.221d7314.js"
+  ]
+}
